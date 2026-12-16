@@ -32,7 +32,7 @@ class BibliografieController extends ActionController
     {
         $this->settings['debug'] = empty($this->settings['debug']) ? false : true;
         $this->settings['zotero']['format'] = empty($this->settings['zotero']['format']) ? 'json' : $this->settings['zotero']['format'];
-        $this->settings['zotero']['locale'] = empty($GLOBALS['TSFE']->config['config']['htmlTag_langKey']) ? 'de-DE' : $GLOBALS['TSFE']->config['config']['htmlTag_langKey'];
+        $this->settings['zotero']['locale'] = empty($this->request->getAttribute('frontend.typoscript')->getConfigArray()['htmlTag_langKey']) ? 'de-DE' : $this->request->getAttribute('frontend.typoscript')->getConfigArray()['htmlTag_langKey'];
         $this->settings['zotero']['linkWrap'] = empty($this->settings['zotero']['linkWrap']) ? 0 : 1;
         $this->settings['zotero']['limit'] = empty($this->settings['zotero']['limit']) ? 100 : $this->settings['zotero']['limit'];
         $this->settings['zotero']['virtualCollection'] = empty($this->settings['zotero']['virtualCollection']) ? false : true;

@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <xliff version="1.0">
     <file source-language="en" target-language="de" datatype="plaintext" original="messages" date="2019-03-18T13:28:49Z" product-name="slub_zotero">
         <header/>
@@ -58,7 +58,7 @@
                 <target>Top Titel (items/top)</target>
             </trans-unit>
             <trans-unit id="flexform.tableOfContents">
-                <target>Inhaltsverzeichnis Modus</target>    
+                <target>Inhaltsverzeichnis Modus</target>
             </trans-unit>
             <trans-unit id="flexform.limit">
                 <target>Limit der Abfrage</target>
@@ -75,7 +75,6 @@
             <trans-unit id="flexform.virtualCollection">
                 <target>Erzeuge eine vituelle Kollektion mit dem Veröffentlichungsjahr.</target>
             </trans-unit>
-
         </body>
     </file>
 </xliff>

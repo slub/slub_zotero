@@ -1,113 +1,99 @@
+<?xml version="1.0"?>
 <T3DataStructure>
-  <sheets>
-    <sDEF>
-      <ROOT>
-        <TCEforms>
-          <sheetTitle>LLL:EXT:slub_zotero/Resources/Private/Language/Backend.xlf:flexform.title</sheetTitle>
-        </TCEforms>
-        <type>array</type>
-        <el>
-          <settings.zotero.type>
-            <TCEforms>
-            <label>LLL:EXT:slub_zotero/Resources/Private/Language/Backend.xlf:flexform.type</label>
-                <config>
-                    <type>radio</type>
-                      <items type="array">
-                          <numIndex index="0" type="array">
-                            <numIndex index="0">LLL:EXT:slub_zotero/Resources/Private/Language/Backend.xlf:flexform.type.users</numIndex>
-                            <numIndex index="1">users</numIndex>
-                          </numIndex>
-                          <numIndex index="1" type="array">
-                            <numIndex index="0">LLL:EXT:slub_zotero/Resources/Private/Language/Backend.xlf:flexform.type.groups</numIndex>
-                            <numIndex index="1">groups</numIndex>
-                          </numIndex>
-                      </items>
-                      <default>groups</default>
-                      <eval>required</eval>
-                </config>
-            </TCEforms>
-          </settings.zotero.type>
-          <settings.zotero.action>
-            <TCEforms>
-            <label>LLL:EXT:slub_zotero/Resources/Private/Language/Backend.xlf:flexform.action</label>
-                <config>
-                    <type>radio</type>
-                      <items type="array">
-                          <numIndex index="0" type="array">
-                            <numIndex index="0">LLL:EXT:slub_zotero/Resources/Private/Language/Backend.xlf:flexform.action.collections</numIndex>
-                            <numIndex index="1">collections</numIndex>
-                          </numIndex>
-                          <numIndex index="1" type="array">
-                            <numIndex index="0">LLL:EXT:slub_zotero/Resources/Private/Language/Backend.xlf:flexform.action.items</numIndex>
-                            <numIndex index="1">items</numIndex>
-                          </numIndex>
-                          <numIndex index="2" type="array">
-                            <numIndex index="0">LLL:EXT:slub_zotero/Resources/Private/Language/Backend.xlf:flexform.action.items.top</numIndex>
-                            <numIndex index="1">items/top</numIndex>
-                          </numIndex>
-                      </items>
-                      <default>collections</default>
-                      <eval>required</eval>
-                </config>
-            </TCEforms>
-          </settings.zotero.action>
-          <settings.zotero.key>
-            <TCEforms>
-              <label>LLL:EXT:slub_zotero/Resources/Private/Language/Backend.xlf:flexform.key</label>
-              <config>
-                <type>input</type>
-                <size>20</size>
-                <eval>required</eval>
-              </config>
-            </TCEforms>
-          </settings.zotero.key>
-          <settings.zotero.id>
-            <TCEforms>
-              <label>LLL:EXT:slub_zotero/Resources/Private/Language/Backend.xlf:flexform.id</label>
-              <config>
-                <type>input</type>
-                <size>20</size>
-                <max>7</max>
-                <eval>required</eval>
-              </config>
-            </TCEforms>
-          </settings.zotero.id>
-          <settings.zotero.subCollectionId>
-            <TCEforms>
-              <label>LLL:EXT:slub_zotero/Resources/Private/Language/Backend.xlf:flexform.subCollectionId</label>
-              <config>
-                <type>input</type>
-                <size>20</size>
-                <default></default>
-              </config>
-            </TCEforms>
-          </settings.zotero.subCollectionId>
-          <settings.zotero.limit>
-            <TCEforms>
-              <label>LLL:EXT:slub_zotero/Resources/Private/Language/Backend.xlf:flexform.limit</label>
-              <config>
-                <type>input</type>
-                <size>20</size>
-                <default></default>
-              </config>
-            </TCEforms>
-          </settings.zotero.limit>
-          <settings.zotero.sortingField>
-            <TCEforms>
-              <label>LLL:EXT:slub_zotero/Resources/Private/Language/Backend.xlf:flexform.sorting.field</label>
-              <config>
-                <type>select</type>
-                <renderType>selectSingle</renderType>
-                <items type="array">
-                  <numIndex index="0" type="array">
-                    <numIndex index="0">dateAdded</numIndex>
-                    <numIndex index="1">dateAdded</numIndex>
-                  </numIndex>
-                  <numIndex index="1" type="array">
-                    <numIndex index="0">dateModified</numIndex>
-                    <numIndex index="1">dateModified</numIndex>
-                  </numIndex>
-                  <!--
+    <sheets>
+        <sDEF>
+            <ROOT>
+                <sheetTitle>LLL:EXT:slub_zotero/Resources/Private/Language/Backend.xlf:flexform.title</sheetTitle>
+                <type>array</type>
+                <el>
+                    <settings.zotero.type>
+                        <label>LLL:EXT:slub_zotero/Resources/Private/Language/Backend.xlf:flexform.type</label>
+                        <config>
+                            <type>radio</type>
+                            <items type="array">
+                                <numIndex index="0" type="array">
+                                    <label>LLL:EXT:slub_zotero/Resources/Private/Language/Backend.xlf:flexform.type.users</label>
+                                    <value>users</value>
+                                </numIndex>
+                                <numIndex index="1" type="array">
+                                    <label>LLL:EXT:slub_zotero/Resources/Private/Language/Backend.xlf:flexform.type.groups</label>
+                                    <value>groups</value>
+                                </numIndex>
+                            </items>
+                            <default>groups</default>
+                            <required>1</required>
+                        </config>
+                    </settings.zotero.type>
+                    <settings.zotero.action>
+                        <label>LLL:EXT:slub_zotero/Resources/Private/Language/Backend.xlf:flexform.action</label>
+                        <config>
+                            <type>radio</type>
+                            <items type="array">
+                                <numIndex index="0" type="array">
+                                    <label>LLL:EXT:slub_zotero/Resources/Private/Language/Backend.xlf:flexform.action.collections</label>
+                                    <value>collections</value>
+                                </numIndex>
+                                <numIndex index="1" type="array">
+                                    <label>LLL:EXT:slub_zotero/Resources/Private/Language/Backend.xlf:flexform.action.items</label>
+                                    <value>items</value>
+                                </numIndex>
+                                <numIndex index="2" type="array">
+                                    <label>LLL:EXT:slub_zotero/Resources/Private/Language/Backend.xlf:flexform.action.items.top</label>
+                                    <value>items/top</value>
+                                </numIndex>
+                            </items>
+                            <default>collections</default>
+                            <required>1</required>
+                        </config>
+                    </settings.zotero.action>
+                    <settings.zotero.key>
+                        <label>LLL:EXT:slub_zotero/Resources/Private/Language/Backend.xlf:flexform.key</label>
+                        <config>
+                            <type>input</type>
+                            <size>20</size>
+                            <required>1</required>
+                        </config>
+                    </settings.zotero.key>
+                    <settings.zotero.id>
+                        <label>LLL:EXT:slub_zotero/Resources/Private/Language/Backend.xlf:flexform.id</label>
+                        <config>
+                            <type>input</type>
+                            <size>20</size>
+                            <max>7</max>
+                            <required>1</required>
+                        </config>
+                    </settings.zotero.id>
+                    <settings.zotero.subCollectionId>
+                        <label>LLL:EXT:slub_zotero/Resources/Private/Language/Backend.xlf:flexform.subCollectionId</label>
+                        <config>
+                            <type>input</type>
+                            <size>20</size>
+                            <default/>
+                        </config>
+                    </settings.zotero.subCollectionId>
+                    <settings.zotero.limit>
+                        <label>LLL:EXT:slub_zotero/Resources/Private/Language/Backend.xlf:flexform.limit</label>
+                        <config>
+                            <type>input</type>
+                            <size>20</size>
+                            <default/>
+                        </config>
+                    </settings.zotero.limit>
+                    <settings.zotero.sortingField>
+                        <label>LLL:EXT:slub_zotero/Resources/Private/Language/Backend.xlf:flexform.sorting.field</label>
+                        <config>
+                            <type>select</type>
+                            <renderType>selectSingle</renderType>
+                            <items type="array">
+                                <numIndex index="0" type="array">
+                                    <label>dateAdded</label>
+                                    <value>dateAdded</value>
+                                </numIndex>
+                                <numIndex index="1" type="array">
+                                    <label>dateModified</label>
+                                    <value>dateModified</value>
+                                </numIndex>
+                                <!--
                   <numIndex index="2" type="array">
                     <numIndex index="0">title</numIndex>
                     <numIndex index="1">title</numIndex>
@@ -165,85 +151,70 @@
                     <numIndex index="1">numItems</numIndex>
                   </numIndex>
                   -->
-                </items>
-                <default>dateAdded</default>
-              </config>
-            </TCEforms>
-          </settings.zotero.sortingField>
-          <settings.zotero.sorting>
-            <TCEforms>
-            <label>LLL:EXT:slub_zotero/Resources/Private/Language/Backend.xlf:flexform.sorting</label>
-              <config>
-                <type>radio</type>
-                <items type="array">
-                  <numIndex index="0" type="array">
-                    <numIndex index="0">LLL:EXT:slub_zotero/Resources/Private/Language/Backend.xlf:flexform.sorting.asc</numIndex>
-                    <numIndex index="1">asc</numIndex>
-                  </numIndex>
-                  <numIndex index="1" type="array">
-                    <numIndex index="0">LLL:EXT:slub_zotero/Resources/Private/Language/Backend.xlf:flexform.sorting.desc</numIndex>
-                    <numIndex index="1">desc</numIndex>
-                  </numIndex>
-                </items>
-                <default>asc</default>
-              </config>
-            </TCEforms>
-          </settings.zotero.sorting>
-          <settings.zotero.style>
-            <TCEforms>
-              <label>LLL:EXT:slub_zotero/Resources/Private/Language/Backend.xlf:flexform.style</label>
-              <config>
-                <type>input</type>
-                <size>100</size>
-                <max>100</max>
-                <default></default>
-              </config>
-            </TCEforms>
-          </settings.zotero.style>
-          <settings.zotero.titleLink>
-            <TCEforms>
-              <label>LLL:EXT:slub_zotero/Resources/Private/Language/Backend.xlf:flexform.titleLink</label>
-              <config>
-                <type>check</type>
-              </config>
-            </TCEforms>
-          </settings.zotero.titleLink>
-          <settings.zotero.linkWrap>
-            <TCEforms>
-              <label>LLL:EXT:slub_zotero/Resources/Private/Language/Backend.xlf:flexform.linkWrap</label>
-              <config>
-                <type>check</type>
-              </config>
-            </TCEforms>
-          </settings.zotero.linkWrap>
-          <settings.zotero.virtualCollection>
-            <TCEforms>
-              <displayCond>FIELD:settings.zotero.action:=:collections</displayCond>
-              <label>LLL:EXT:slub_zotero/Resources/Private/Language/Backend.xlf:flexform.virtualCollection</label>
-              <config>
-                <type>check</type>
-              </config>
-            </TCEforms>
-          </settings.zotero.virtualCollection>
-          <settings.zotero.ajaxMode>
-            <TCEforms>
-              <displayCond>FIELD:settings.zotero.action:=:collections</displayCond>
-              <label>LLL:EXT:slub_zotero/Resources/Private/Language/Backend.xlf:flexform.ajaxMode</label>
-              <config>
-                <type>check</type>
-              </config>
-            </TCEforms>
-          </settings.zotero.ajaxMode>
-          <settings.zotero.tableOfContents>
-          <TCEforms>
-              <label>LLL:EXT:slub_zotero/Resources/Private/Language/Backend.xlf:flexform.tableOfContents</label>
-              <config>
-                <type>check</type>
-              </config>
-            </TCEforms>
-          </settings.zotero.tableOfContents>
-        </el>
-      </ROOT>
-    </sDEF>
-  </sheets>
+                            </items>
+                            <default>dateAdded</default>
+                        </config>
+                    </settings.zotero.sortingField>
+                    <settings.zotero.sorting>
+                        <label>LLL:EXT:slub_zotero/Resources/Private/Language/Backend.xlf:flexform.sorting</label>
+                        <config>
+                            <type>radio</type>
+                            <items type="array">
+                                <numIndex index="0" type="array">
+                                    <label>LLL:EXT:slub_zotero/Resources/Private/Language/Backend.xlf:flexform.sorting.asc</label>
+                                    <value>asc</value>
+                                </numIndex>
+                                <numIndex index="1" type="array">
+                                    <label>LLL:EXT:slub_zotero/Resources/Private/Language/Backend.xlf:flexform.sorting.desc</label>
+                                    <value>desc</value>
+                                </numIndex>
+                            </items>
+                            <default>asc</default>
+                        </config>
+                    </settings.zotero.sorting>
+                    <settings.zotero.style>
+                        <label>LLL:EXT:slub_zotero/Resources/Private/Language/Backend.xlf:flexform.style</label>
+                        <config>
+                            <type>input</type>
+                            <size>100</size>
+                            <max>100</max>
+                            <default/>
+                        </config>
+                    </settings.zotero.style>
+                    <settings.zotero.titleLink>
+                        <label>LLL:EXT:slub_zotero/Resources/Private/Language/Backend.xlf:flexform.titleLink</label>
+                        <config>
+                            <type>check</type>
+                        </config>
+                    </settings.zotero.titleLink>
+                    <settings.zotero.linkWrap>
+                        <label>LLL:EXT:slub_zotero/Resources/Private/Language/Backend.xlf:flexform.linkWrap</label>
+                        <config>
+                            <type>check</type>
+                        </config>
+                    </settings.zotero.linkWrap>
+                    <settings.zotero.virtualCollection>
+                        <displayCond>FIELD:settings.zotero.action:=:collections</displayCond>
+                        <label>LLL:EXT:slub_zotero/Resources/Private/Language/Backend.xlf:flexform.virtualCollection</label>
+                        <config>
+                            <type>check</type>
+                        </config>
+                    </settings.zotero.virtualCollection>
+                    <settings.zotero.ajaxMode>
+                        <displayCond>FIELD:settings.zotero.action:=:collections</displayCond>
+                        <label>LLL:EXT:slub_zotero/Resources/Private/Language/Backend.xlf:flexform.ajaxMode</label>
+                        <config>
+                            <type>check</type>
+                        </config>
+                    </settings.zotero.ajaxMode>
+                    <settings.zotero.tableOfContents>
+                        <label>LLL:EXT:slub_zotero/Resources/Private/Language/Backend.xlf:flexform.tableOfContents</label>
+                        <config>
+                            <type>check</type>
+                        </config>
+                    </settings.zotero.tableOfContents>
+                </el>
+            </ROOT>
+        </sDEF>
+    </sheets>
 </T3DataStructure>

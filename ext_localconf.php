@@ -14,12 +14,8 @@ call_user_func(
             // non-cacheable actions
             [
 
-            ]
-        );
-
-        // wizards
-        \TYPO3\CMS\Core\Utility\ExtensionManagementUtility::addPageTSConfig(
-            '@import "EXT:slub_zotero/Configuration/TsConfig/ContentElementWizard.tsconfig"'
+            ],
+            \TYPO3\CMS\Extbase\Utility\ExtensionUtility::PLUGIN_TYPE_CONTENT_ELEMENT
         );
     }
 );

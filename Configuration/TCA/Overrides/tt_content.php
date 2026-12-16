@@ -15,10 +15,11 @@ call_user_func(
         );
 
         $pluginSignature = 'slubzotero_zoterobib';
-        $GLOBALS['TCA']['tt_content']['types']['list']['subtypes_addlist'][$pluginSignature] = 'pi_flexform';
+        \TYPO3\CMS\Core\Utility\ExtensionManagementUtility::addToAllTCAtypes('tt_content', '--div--;Configuration,pi_flexform,', $pluginSignature, 'after:subheader');
         ExtensionManagementUtility::addPiFlexFormValue(
-            $pluginSignature,
-            'FILE:EXT:slub_zotero/Configuration/FlexForms/Slub_Zotero.xml'
+            '*',
+            'FILE:EXT:slub_zotero/Configuration/FlexForms/Slub_Zotero.xml',
+            $pluginSignature
         );
 
     }
