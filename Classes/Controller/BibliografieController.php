@@ -92,13 +92,13 @@ class BibliografieController extends ActionController
         $url .= '&locale=' . $this->settings['zotero']['locale'];
 
         // additional params
-        if ($this->settings['zotero']['limit']) {
+        if (isset($this->settings['zotero']['limit'])) {
             $url .= '&limit=' . $this->settings['zotero']['limit'];
         }
-        if ($this->settings['zotero']['style']) {
+        if (isset($this->settings['zotero']['style'])) {
             $url .= '&style=' . $this->settings['zotero']['style'];
         }
-        if ($this->settings['zotero']['include']) {
+        if (isset($this->settings['zotero']['include'])) {
             $url .= '&include=' . $this->settings['zotero']['include'];
         }
         $url .= '&key=' . $this->settings['zotero']['key'];
@@ -156,10 +156,9 @@ class BibliografieController extends ActionController
     // set results from api call to items request
     public function getItemsAsCollection(): array
     {
-        if ($this->zotero['request']['collection']) {
+        if (isset($this->zotero['request']['collection'])) {
             $this->settings['zotero']['subCollectionId'] = $this->zotero['request']['collection'];
         }
-
         $this->settings['zotero']['include'] = 'bib,data,citation';
         $items = $this->getApiResults($this->settings['zotero']['action']);
         $this->transformItemsToCollection($items);
@@ -173,7 +172,7 @@ class BibliografieController extends ActionController
     // set results from api call to items request
     public function getItems(): array
     {
-        if ($this->zotero['request']['collection']) {
+        if (isset($this->zotero['request']['collection'])) {
             $this->settings['zotero']['subCollectionId'] = $this->zotero['request']['collection'];
         }
 
@@ -312,7 +311,7 @@ class BibliografieController extends ActionController
     {
         $collection = [];
         foreach ($items as $item) {
-            $collectionTitle = substr($item['meta']['parsedDate'], 0, 4);
+            $collectionTitle = substr($item['meta']['parsedDate']??'', 0, 4);
             $collection[ $collectionTitle ]['data']['title'] = $collectionTitle;
             $collection[ $collectionTitle ]['items'][ $item['key'] ] = $item;
         }
